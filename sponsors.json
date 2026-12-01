@@ -1,0 +1,19 @@
+{
+  "sponsors": [
+    {
+      "name": "Cheese_Cake",
+      "amount": 5000000,
+      "currency": "вирт"
+    },
+    {
+      "name": "Jordan_Strong",
+      "amount": 5000050,
+      "currency": "вирт"
+    },
+        {
+      "name": "Yura_Polukoshko",
+      "amount": 3500000,
+      "currency": "вирт"
+    }
+  ]
+}
