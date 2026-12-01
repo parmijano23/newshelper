@@ -1,7 +1,7 @@
-﻿{
-  "version": "1.0",
-  "version_num": 10000,
-  "url": "https://raw.githubusercontent.com/parmijano23/newshelper/v1.0/newshelper.luac",
-  "md5": "8843894b4e32b60f434b653914d32220",
-  "changelog": "v1.0: релизная сборка NEWS Helper."
+{
+  "version": "1.1",
+  "version_num": 10100,
+  "url": "https://raw.githubusercontent.com/parmijano23/newshelper/v1.1/newshelper.luac",
+  "md5": "b016fe48802e0ac42fea393786703434",
+  "changelog": "v1.1: серверная база вариантов П.Р.О., предупреждения и копирование причины, горячие клавиши, автодокачка библиотек."
 }
