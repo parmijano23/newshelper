@@ -1,7 +1,7 @@
 {
-  "version": "1.1",
-  "version_num": 10100,
-  "url": "https://raw.githubusercontent.com/parmijano23/newshelper/v1.1/newshelper.luac",
-  "md5": "b016fe48802e0ac42fea393786703434",
-  "changelog": "v1.1: серверная база вариантов П.Р.О., предупреждения и копирование причины, горячие клавиши, автодокачка библиотек."
+  "version": "1.2",
+  "version_num": 10200,
+  "url": "https://raw.githubusercontent.com/parmijano23/newshelper/v1.2/newshelper.luac",
+  "md5": "ee5d83e35b7296a94213cc8693a7dd17",
+  "changelog": "v1.2: компактная панель вкладок с иконками, вкладка Онлайн по clist, счётчик символов X/80, локальное скрытие и возврат вариантов, поддержка нескольких ферм."
 }
