@@ -1,7 +1,7 @@
 {
-  "version": "1.3",
-  "version_num": 10300,
-  "url": "https://raw.githubusercontent.com/parmijano23/newshelper/v1.3/newshelper.luac",
-  "md5": "8435ce0bc588791af8d481b8eff84465",
-  "changelog": "v1.3: вкладка Онлайн (режим Инкогнито, звёздочка спонсора, автообновление и выход из сети), сворачивание контрактов, минимальная сумма спонсорства."
+  "version": "1.3.1",
+  "version_num": 10301,
+  "url": "https://raw.githubusercontent.com/parmijano23/newshelper/v1.3.1/newshelper.luac",
+  "md5": "969b5aaa37086d128f43c79aead33ec9",
+  "changelog": "v1.3.1: убрано объявление про набор фермеров и заместителей у ферм."
 }
