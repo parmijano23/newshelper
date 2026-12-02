@@ -24,6 +24,16 @@
       "name": "Cann_Red",
       "amount": 3000000,
       "currency": "вирт"
-    }    
+    },    
+            {
+      "name": "Andrey_Kolochev",
+      "amount": 2000000,
+      "currency": "вирт"
+    },
+            {
+      "name": "Darya_Kolocheva",
+      "amount": 2000000,
+      "currency": "вирт"
+    }
   ]
 }
