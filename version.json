@@ -1,7 +1,7 @@
 {
-  "version": "1.3.1",
-  "version_num": 10301,
-  "url": "https://raw.githubusercontent.com/parmijano23/newshelper/v1.3.1/newshelper.luac",
-  "md5": "969b5aaa37086d128f43c79aead33ec9",
-  "changelog": "v1.3.1: убрано объявление про набор фермеров и заместителей у ферм."
+  "version": "1.3.2",
+  "version_num": 10302,
+  "url": "https://raw.githubusercontent.com/parmijano23/newshelper/v1.3.2/newshelper.luac",
+  "md5": "37f67427e5679bc0f6004c560e7c2ea4",
+  "changelog": "v1.3.2: приоритет ручных вариантов от пользователей при случайном выборе (кнопка и F2)."
 }
