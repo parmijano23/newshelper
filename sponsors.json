@@ -19,6 +19,11 @@
       "name": "Elena_Legalova",
       "amount": 6000228,
       "currency": "вирт"
-    }
+    },
+        {
+      "name": "Cann_Red",
+      "amount": 3000000,
+      "currency": "вирт"
+    }    
   ]
 }
