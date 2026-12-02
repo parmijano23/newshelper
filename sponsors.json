@@ -3,55 +3,46 @@
                      {
                          "name":  "Cheese_Cake",
                          "amount":  5000000,
-                         "currency":  "вирт",
                          "newsroom":  "LVN"
                      },
                      {
                          "name":  "Jordan_Strong",
                          "amount":  5000050,
-                         "currency":  "вирт",
                          "newsroom":  "LVN"
                      },
                      {
                          "name":  "Yura_Polykoshko",
                          "amount":  8500000,
-                         "currency":  "вирт",
                          "newsroom":  "LVN"
                      },
                      {
                          "name":  "Elena_Legalova",
                          "amount":  6000228,
-                         "currency":  "вирт",
                          "newsroom":  "LVN"
                      },
                      {
                          "name":  "Cann_Red",
                          "amount":  3000000,
-                         "currency":  "вирт",
                          "newsroom":  "LVN"
                      },
                      {
                          "name":  "Andrey_Kolochev",
                          "amount":  2000000,
-                         "currency":  "вирт",
                          "newsroom":  "LVN"
                      },
                      {
                          "name":  "Darya_Kolocheva",
                          "amount":  2000000,
-                         "currency":  "вирт",
                          "newsroom":  "LVN"
                      },
                      {
                          "name":  "Tim_Minches",
                          "amount":  1,
-                         "currency":  "вирт",
                          "newsroom":  "LVN"
                      },
                      {
                          "name":  "Viktoria_Reisen",
                          "amount":  10000000,
-                         "currency":  "вирт",
                          "newsroom":  "LVN"
                      }
                  ]
