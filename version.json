@@ -1,7 +1,7 @@
 {
-  "version": "1.2",
-  "version_num": 10200,
-  "url": "https://raw.githubusercontent.com/parmijano23/newshelper/v1.2/newshelper.luac",
-  "md5": "ee5d83e35b7296a94213cc8693a7dd17",
-  "changelog": "v1.2: компактная панель вкладок с иконками, вкладка Онлайн по clist, счётчик символов X/80, локальное скрытие и возврат вариантов, поддержка нескольких ферм."
+  "version": "1.3",
+  "version_num": 10300,
+  "url": "https://raw.githubusercontent.com/parmijano23/newshelper/v1.3/newshelper.luac",
+  "md5": "8435ce0bc588791af8d481b8eff84465",
+  "changelog": "v1.3: вкладка Онлайн (режим Инкогнито, звёздочка спонсора, автообновление и выход из сети), сворачивание контрактов, минимальная сумма спонсорства."
 }
