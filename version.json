@@ -1,7 +1,7 @@
 {
-  "version": "1.3.4",
-  "version_num": 10304,
-  "url": "https://raw.githubusercontent.com/parmijano23/newshelper/v1.3.4/newshelper.luac",
-  "md5": "54eb3c11df92c52058900a2ec808427b",
-  "changelog": "v1.3.4: отдельные шаблоны для закупки зерна на ферму, строгое разделение рекламы ферм и набора фермеров."
+    "version":  "1.4",
+    "version_num":  10400,
+    "url":  "https://raw.githubusercontent.com/parmijano23/newshelper/v1.4/newshelper.luac",
+    "md5":  "927e9add8e9e79e2ba51403194207c78",
+    "changelog":  "v1.4: новый дизайн mimgui с пастельными темами редакций (SFN/LSN/LVN) и градиентным фоном, статистика редакций в окне спонсоров, пропуск приоритетного варианта по F2 и улучшения авторедактирования."
 }
